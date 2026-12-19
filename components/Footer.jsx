@@ -11,7 +11,7 @@ export default function Footer() {
             Hariharan SM
           </div>
           <p className="text-sm text-mist mt-1">
-            Full Stack Developer · Madurai, India
+            Full Stack Developer (MERN) · Madurai, India
           </p>
         </div>
 

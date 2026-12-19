@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Briefcase, GraduationCap, Languages } from "lucide-react";
+import { Briefcase, GraduationCap, Languages, Award } from "lucide-react";
 
 export default function Experience() {
   return (
@@ -40,7 +40,7 @@ export default function Experience() {
               <span className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full bg-cyan shadow-glow" />
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h4 className="font-display font-semibold text-lg">
-                  React JS / Full Stack Developer
+                  Full Stack Developer (MERN)
                 </h4>
                 <span className="font-mono text-xs text-cyan">May 2023 – Present</span>
               </div>
@@ -103,11 +103,35 @@ export default function Experience() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <span className="text-chalk">Tamil</span>
-                  <span className="font-mono text-xs text-mist">C1 · Advanced</span>
+                  <span className="font-mono text-xs text-mist">Native</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-chalk">English</span>
-                  <span className="font-mono text-xs text-mist">B2 · Upper Intermediate</span>
+                  <span className="font-mono text-xs text-mist">Professional working proficiency</span>
+                </div>
+              </div>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="rounded-2xl border border-line bg-panel/60 backdrop-blur-sm p-7 sm:p-9"
+            >
+              <div className="flex items-center gap-3 mb-6">
+                <div className="h-10 w-10 grid place-items-center rounded-lg border border-cyan/30 bg-cyan/5 text-cyan">
+                  <Award size={18} />
+                </div>
+                <h3 className="font-display font-semibold text-xl">Certifications</h3>
+              </div>
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-chalk">Claude Code in Action</span>
+                  <span className="font-mono text-xs text-mist">Anthropic</span>
+                </div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-chalk">SQL (Basic)</span>
+                  <span className="font-mono text-xs text-mist">HackerRank</span>
                 </div>
               </div>
             </motion.div>

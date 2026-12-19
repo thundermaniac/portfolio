@@ -53,6 +53,15 @@ export default function Navigation() {
           ))}
           <li>
             <a
+              href="/Hariharan_SM_Resume.pdf"
+              download
+              className="text-sm text-mist hover:text-chalk transition-colors"
+            >
+              Download Resume
+            </a>
+          </li>
+          <li>
+            <a
               href="#contact"
               className="text-sm font-medium px-4 py-2 rounded-full border border-cyan/40 text-cyan hover:bg-cyan hover:text-ink transition-all"
             >
@@ -90,6 +99,16 @@ export default function Navigation() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/Hariharan_SM_Resume.pdf"
+                  download
+                  onClick={() => setOpen(false)}
+                  className="block text-cyan py-1"
+                >
+                  Download Resume
+                </a>
+              </li>
             </ul>
           </motion.div>
         )}

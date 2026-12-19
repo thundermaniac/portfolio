@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Hariharan SM — Full Stack Developer",
+  title: "Hariharan SM — Full Stack Developer (MERN)",
   description:
     "Full Stack Developer (MERN) with 3+ years building production-grade web apps, real-time AI monitoring systems, government analytics dashboards, and cross-platform mobile apps.",
   keywords: [
@@ -16,7 +16,7 @@ export const metadata = {
   ],
   authors: [{ name: "Hariharan SM" }],
   openGraph: {
-    title: "Hariharan SM — Full Stack Developer",
+    title: "Hariharan SM — Full Stack Developer (MERN)",
     description:
       "Full Stack Developer (MERN) building real-time AI systems, analytics dashboards, and mobile apps.",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hariharan SM — Full Stack Developer",
+    title: "Hariharan SM — Full Stack Developer (MERN)",
     description:
       "Full Stack Developer (MERN) building real-time AI systems, analytics dashboards, and mobile apps.",
   },

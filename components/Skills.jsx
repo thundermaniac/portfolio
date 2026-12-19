@@ -16,12 +16,12 @@ const groups = [
   {
     icon: Layout,
     title: "Frontend",
-    skills: ["React.js", "Redux", "Context API", "Hooks", "JavaScript (ES6+)", "HTML5", "CSS3", "Material UI"],
+    skills: ["React.js", "Next.js", "Redux", "JavaScript (ES6+)", "TypeScript (Basic)", "Tailwind CSS", "CSS3", "Material UI"],
   },
   {
     icon: Server,
     title: "Backend",
-    skills: ["Node.js", "Express.js", "REST API design", "WebSocket", "Firebase"],
+    skills: ["Node.js", "Express.js", "Python", "Django REST Framework", "FastAPI", "REST API design", "WebSocket", "Firebase", "Razorpay"],
   },
   {
     icon: Smartphone,
@@ -46,12 +46,12 @@ const groups = [
   {
     icon: Cloud,
     title: "Cloud & DevOps",
-    skills: ["Google Cloud Platform", "Google Drive API", "CI/CD", "Git", "GitHub"],
+    skills: ["Google Cloud Platform", "Google Drive API", "CI/CD", "Git"],
   },
   {
     icon: Wrench,
     title: "Tools",
-    skills: ["Postman", "Swagger", "VS Code"],
+    skills: ["Postman", "Swagger"],
   },
 ];
 

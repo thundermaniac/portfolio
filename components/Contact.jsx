@@ -36,6 +36,9 @@ export default function Contact() {
               Open to full stack roles and interesting problems. The quickest way to
               reach me is email or LinkedIn — I usually reply within a day.
             </p>
+            <p className="mt-3 text-sm text-cyan">
+              15-day notice period · Open to relocation (Bangalore/Chennai/Hyderabad) · Open to freelance projects
+            </p>
 
             <div className="mt-9 space-y-3">
               {[
@@ -44,7 +47,7 @@ export default function Contact() {
                 { icon: Github, label: "github.com/thundermaniac", href: "https://github.com/thundermaniac" },
                 {
                   icon: Linkedin,
-                  label: "linkedin.com/in/hariharan-sm",
+                  label: "linkedin.com/in/hariharan-sm-72a025268",
                   href: "https://linkedin.com/in/hariharan-sm-72a025268",
                 },
               ].map(({ icon: Icon, label, href }) => (

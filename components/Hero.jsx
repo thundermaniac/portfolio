@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, ArrowDown, MapPin } from "lucide-react";
+import { Github, Linkedin, Mail, ArrowDown, MapPin, Download } from "lucide-react";
 
 const container = {
   hidden: {},
@@ -26,9 +26,7 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto px-6 w-full">
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.div variants={item} className="flex items-center gap-2 mb-6">
-            <span className="mono-label">Full Stack Developer</span>
-            <span className="h-px w-12 bg-cyan/40" />
-            <span className="mono-label !text-mist">MERN Stack</span>
+            <span className="mono-label">Full Stack Developer (MERN)</span>
           </motion.div>
 
           <motion.h1
@@ -40,7 +38,7 @@ export default function Hero() {
 
           <motion.p
             variants={item}
-            className="mt-6 max-w-2xl text-lg sm:text-xl text-mist leading-relaxed"
+            className="mt-6 max-w-2xl text-lg sm:text-xl text-slate-300 leading-relaxed"
           >
             I build production-grade web applications — from{" "}
             <span className="text-chalk">real-time AI monitoring systems</span> and{" "}
@@ -55,6 +53,10 @@ export default function Hero() {
             Madurai, Tamil Nadu, India
           </motion.div>
 
+          <motion.p variants={item} className="mt-3 text-sm text-cyan">
+            15-day notice period · Open to relocation (Bangalore/Chennai/Hyderabad) · Open to freelance projects
+          </motion.p>
+
           <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-4">
             <a
               href="#work"
@@ -68,6 +70,14 @@ export default function Hero() {
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-line text-chalk hover:border-cyan/50 transition-colors"
             >
               Contact me
+            </a>
+            <a
+              href="/Hariharan_SM_Resume.pdf"
+              download
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-cyan/40 text-cyan hover:bg-cyan hover:text-ink transition-colors"
+            >
+              <Download size={17} />
+              Download Resume
             </a>
 
             <div className="flex items-center gap-3 sm:ml-2">
