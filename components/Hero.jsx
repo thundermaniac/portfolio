@@ -72,7 +72,7 @@ export default function Hero() {
               Contact me
             </a>
             <a
-              href="/Hariharan_SM_Resume.pdf"
+              href="https://drive.google.com/file/d/1OYmbbUKH2yfoDhZ5UnPQViYqj124n6A5/view?usp=sharing"
               download
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-cyan/40 text-cyan hover:bg-cyan hover:text-ink transition-colors"
             >

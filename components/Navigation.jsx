@@ -53,7 +53,7 @@ export default function Navigation() {
           ))}
           <li>
             <a
-              href="/Hariharan_SM_Resume.pdf"
+              href="https://drive.google.com/file/d/1OYmbbUKH2yfoDhZ5UnPQViYqj124n6A5/view?usp=sharing"
               download
               className="text-sm text-mist hover:text-chalk transition-colors"
             >
@@ -101,7 +101,7 @@ export default function Navigation() {
               ))}
               <li>
                 <a
-                  href="/Hariharan_SM_Resume.pdf"
+                  href="https://drive.google.com/file/d/1OYmbbUKH2yfoDhZ5UnPQViYqj124n6A5/view?usp=sharing"
                   download
                   onClick={() => setOpen(false)}
                   className="block text-cyan py-1"
