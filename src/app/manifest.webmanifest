@@ -1,0 +1,17 @@
+{
+  "short_name": "Hariharan SM",
+  "name": "Hariharan SM — Full Stack Developer (MERN)",
+  "description": "Portfolio of Hariharan SM, Full Stack Developer (MERN) based in Madurai.",
+  "icons": [
+    {
+      "src": "https://github.com/thundermaniac.png",
+      "type": "image/png",
+      "sizes": "460x460",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b"
+}

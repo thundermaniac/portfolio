@@ -1,0 +1,53 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "./src/scripts/build-registry.mts",
+    "./src/scripts/sync-numbers.mts"
+  ],
+  "exclude": [
+    "node_modules",
+    "src/features/doc",
+    "src/features/blog",
+    "src/features/blocks",
+    "src/features/bookmark",
+    "src/features/craft",
+    "src/features/font",
+    "src/features/sponsor",
+    "src/components/command-menu.tsx",
+    "src/components/mdx.tsx",
+    "src/lib/remark-component.ts"
+  ]
+}
