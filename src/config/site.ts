@@ -26,8 +26,8 @@ export const SITE_OPEN_GRAPH = {
   images: [
     {
       url: SITE_INFO.ogImage,
-      width: 1200,
-      height: 630,
+      width: 800,
+      height: 800,
       alt: SITE_INFO.name,
     },
   ],

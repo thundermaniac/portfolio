@@ -4,9 +4,9 @@
   "description": "Portfolio of Hariharan SM, Full Stack Developer (MERN) based in Madurai.",
   "icons": [
     {
-      "src": "https://github.com/thundermaniac.png",
-      "type": "image/png",
-      "sizes": "460x460",
+      "src": "/avatar.jpg",
+      "type": "image/jpeg",
+      "sizes": "800x800",
       "purpose": "any"
     }
   ],

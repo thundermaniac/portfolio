@@ -68,25 +68,25 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "https://github.com/thundermaniac.png",
+        url: "/avatar.jpg",
         sizes: "32x32",
       },
       {
-        url: "https://github.com/thundermaniac.png",
+        url: "/avatar.jpg",
         sizes: "any",
-        type: "image/svg+xml",
+        type: "image/jpeg",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "https://github.com/thundermaniac.png",
+        url: "/avatar.jpg",
         sizes: "any",
-        type: "image/svg+xml",
+        type: "image/jpeg",
         media: "(prefers-color-scheme: dark)",
       },
     ],
     apple: {
-      url: "https://github.com/thundermaniac.png",
-      type: "image/png",
+      url: "/avatar.jpg",
+      type: "image/jpeg",
       sizes: "180x180",
     },
   },

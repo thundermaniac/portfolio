@@ -24,7 +24,7 @@ export const personJsonLd: Person = {
   identifier: USER.username,
   description: SITE_INFO.description,
   jobTitle: USER.jobTitle,
-  image: USER.avatar,
+  image: USER.avatar.startsWith("/") ? `${SITE_INFO.url}${USER.avatar}` : USER.avatar,
   url: SITE_INFO.url,
   // Public profiles opt in via their `sameAs` flag (Knowledge Graph).
   sameAs: SOCIAL_LINKS.filter((link) => link.sameAs).map((link) => link.href),

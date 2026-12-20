@@ -33,10 +33,10 @@ export const USER: User = {
 - **Availability:** 15-day notice period \u00b7 Open to relocation (Bangalore/Chennai/Hyderabad) \u00b7 Open to freelance projects.
 - [Download my resume](https://drive.google.com/file/d/1OYmbbUKH2yfoDhZ5UnPQViYqj124n6A5/view?usp=sharing)
 `,
-  avatar: "https://github.com/thundermaniac.png",
-  avatarOutline: "https://github.com/thundermaniac.png",
-  avatarMonochrome: "https://github.com/thundermaniac.png",
-  ogImage: "https://github.com/thundermaniac.png",
+  avatar: "/avatar.jpg",
+  avatarOutline: "/avatar.jpg",
+  avatarMonochrome: "/avatar.jpg",
+  ogImage: "/avatar.jpg",
   ogVideo: "",
   namePronunciationUrl: "",
   timeZone: "Asia/Kolkata",

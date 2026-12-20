@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server"
+import { AVATAR_JPEG_BASE64 } from "@/lib/avatar-image"
 import { decodeEmail, decodePhoneNumber } from "@/utils/string"
 import sharp from "sharp"
 import VCard from "vcard-creator"
@@ -40,19 +41,31 @@ export async function GET() {
 
 async function getVCardPhoto(url: string) {
   try {
-    const res = await fetch(url)
+    let buffer: Buffer
 
-    if (!res.ok) {
+    if (url === "/avatar.jpg") {
+      // Embedded avatar (see src/lib/avatar-image.ts): no public/ binary
+      // exists in the repo, and fetch() cannot resolve a relative URL
+      // at build time.
+      buffer = Buffer.from(AVATAR_JPEG_BASE64, "base64")
+    } else if (url.startsWith("/")) {
       return null
+    } else {
+      const res = await fetch(url)
+
+      if (!res.ok) {
+        return null
+      }
+
+      const contentType = res.headers.get("Content-Type") || ""
+      if (!contentType.startsWith("image/")) {
+        return null
+      }
+
+      buffer = Buffer.from(await res.arrayBuffer())
     }
 
-    const buffer = Buffer.from(await res.arrayBuffer())
     if (buffer.length === 0) {
-      return null
-    }
-
-    const contentType = res.headers.get("Content-Type") || ""
-    if (!contentType.startsWith("image/")) {
       return null
     }
 
