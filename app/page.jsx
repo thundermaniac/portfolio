@@ -1,21 +1,12 @@
-import Navigation from "@/components/Navigation";
-import Hero from "@/components/Hero";
-import Projects from "@/components/Projects";
-import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
+import AppLayout from "../src/app/(app)/layout";
+import HomePage from "../src/app/(app)/page";
+
+export { metadata } from "../src/app/(app)/page";
 
 export default function Home() {
   return (
-    <main className="relative">
-      <Navigation />
-      <Hero />
-      <Projects />
-      <Skills />
-      <Experience />
-      <Contact />
-      <Footer />
-    </main>
+    <AppLayout>
+      <HomePage />
+    </AppLayout>
   );
 }
