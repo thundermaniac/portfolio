@@ -2,7 +2,7 @@ import { USER } from "@/features/portfolio/data/user"
 
 export function SiteFooterCad() {
   return (
-    <footer className="mx-auto max-w-3xl px-4 py-10 text-sm text-muted-foreground">
+    <footer className="mx-auto max-w-5xl px-4 py-10 text-sm text-muted-foreground">
       <div className="flex flex-col gap-2 border-t border-line pt-6">
         <p>
           © {new Date().getFullYear()} {USER.displayName} · {USER.jobTitle} ·{" "}

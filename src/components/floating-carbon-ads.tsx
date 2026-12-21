@@ -78,7 +78,7 @@ export function FloatingCarbonAds() {
         // 100%, not 100vw, so a classic scrollbar cannot push it onto the
         // content. 400px is as wide as Carbon's responsive unit grows.
         "[--gap:--spacing(4)]",
-        "fixed right-(--gap) bottom-(--gap) z-51 w-[calc((100%-var(--container-3xl))/2-var(--gap)*2)] max-w-100",
+        "fixed right-(--gap) bottom-(--gap) z-51 w-[calc((100%-var(--container-5xl))/2-var(--gap)*2)] max-w-100",
         "flex flex-col gap-2",
         "transition-[opacity,visibility] duration-300 data-[visible=false]:invisible data-[visible=false]:opacity-0"
       )}
